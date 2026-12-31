@@ -314,3 +314,13 @@ details p { padding: 0 40px 24px 0; color: var(--muted); }
   .price strong { font-size: 60px; }
   details p { padding-right: 0; }
 }
+
+/* The promo video, phone-shaped, next to its heading */
+.video-in { display: grid; grid-template-columns: 1fr 360px; gap: 56px; align-items: center; }
+.video-head { margin-bottom: 0; }
+.video-head .lead { margin-bottom: 28px; }
+.promo-video { width: 100%; height: auto; aspect-ratio: 9 / 16; background: #000; border: 1.5px solid #1a1a1a; display: block; }
+@media (max-width: 820px) {
+  .video-in { grid-template-columns: 1fr; gap: 32px; }
+  .promo-video { max-width: 380px; margin: 0 auto; }
+}
